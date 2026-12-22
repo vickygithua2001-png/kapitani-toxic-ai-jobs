@@ -5,10 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak fonts-dejavu
       - run: pip install pillow
       - run: python ai_jobs_long.py
       - uses: actions/upload-artifact@v4
         with:
           name: kapitani-toxic-ai-jobs-long
-          path: output/jobs.png
+          path: kapitani-toxic-ai-jobs-long.mp4
